@@ -10,6 +10,10 @@
 # - 03_plot_predictions.py, 03_plot_map_heterogeneity.py, 03_cumulative.py, etc.
 #   read these files and create the final figure PDFs/PNGs.
 #
+# Usage note
+# - The calculation of marginal effects is currently commented out (lines 105-152) because it requires 
+#   large memory and long runtime.
+# 
 ## ===================================================================== ##
 
 ## prediction with user-specified cov-matrix

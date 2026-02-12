@@ -36,7 +36,7 @@ run: dirs
 	$(PY) 03_plot_by_industry.py
 	$(PY) 03_plot_map_heterogeneity.py
 	$(PY) 03_plot_predictions.py
-	$(PY) 03_projections_degreedays.py
+	# $(PY) 03_projections_degreedays.py
 
 	$(PY) 04_plot_scatter_optimal.py
 	$(PY) 04_plot_costs.py
